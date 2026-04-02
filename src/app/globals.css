@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@config "../../tailwind.config.ts";
+
+@layer base {
+  h1,
+  h2 {
+    @apply font-bold tracking-tight text-on-surface;
+  }
+}
+
